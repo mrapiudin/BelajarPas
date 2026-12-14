@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import brandLogo from './assets/images/logo.png'
 import studentIllustration from './assets/icons/light/woman-reading-paper-receipt.svg'
 import './App.css'
 
@@ -201,7 +202,7 @@ function App() {
     <div className="site-shell">
       <header className="site-header">
         <a className="brand" href="#home" onClick={restartQuiz} aria-label="BelajarPas, kembali ke beranda">
-          <span className="brand-mark">b<span>.</span></span>
+          <span className="brand-mark"><img className="brand-logo" src={brandLogo} alt="" /></span>
           <span className="brand-name">belajarpas</span>
         </a>
         <nav className="main-nav" aria-label="Navigasi utama">
@@ -373,7 +374,7 @@ function App() {
       </main>
 
       <footer className="site-footer">
-        <a className="brand brand--footer" href="#home" onClick={restartQuiz}><span className="brand-mark">b<span>.</span></span><span className="brand-name">belajarpas</span></a>
+        <a className="brand brand--footer" href="#home" onClick={restartQuiz}><span className="brand-mark"><img className="brand-logo" src={brandLogo} alt="" /></span><span className="brand-name">belajarpas</span></a>
         <span>Belajar dengan cara yang cocok buatmu. <i>✳</i></span>
         <span className="footer-note">Dibuat untuk perjalanan belajarmu <span>♡</span></span>
       </footer>
